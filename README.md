@@ -1,2 +1,2 @@
-# genkpad-design.github.io-
+# genkpad-design.github.io
 Genki Tesla
